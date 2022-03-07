@@ -18,7 +18,7 @@
 
     `{fgets(cont, 10, stdin);`
 
-        `*(parr->pdata+i) = strtol(cont, &endptr, 10);                     `
+        `*(parr->pdata+i) = strtol(cont, &endptr, 10);`
 
 `arrOut->pdata = malloc(50);`
 
@@ -42,8 +42,8 @@
 
                 `*(arrOut->pdata+pos) = *(arrIn1->pdata+i);`
 
-                `pos++;                 `
+                `pos++;`
 
-            `a = 0;               `
+            `a = 0;`
 
 `arrOut->size = pos;`
