@@ -1,28 +1,28 @@
-`parr->pdata = malloc(50);`
+`parr->pdata = malloc(50);` Se asigna la memoria para almacenar los elementos del arreglo
 
-`char size[10];`
+`char size[10];` Se asigna para definir la dimensión del arreglo
 
-`char *endptr;`
+`char *endptr;` Variable para filtrar los elementos
 
-`long Size2;`
+`long Size2;` Conversión de caracteres a números a almacenar 
 
-`char cont[10];`
+`char cont[10];` Donde se guardarán los elementos del arreglo
 
-`if(fgets(size, 10, stdin) != NULL)`
+`if(fgets(size, 10, stdin) != NULL)` Input para guardar la dimensión del arreglo
 
-`Size2 = strtol(size, &endptr, 10);`
+`Size2 = strtol(size, &endptr, 10);` Conversión de char a long
 
-`parr->size = Size2;`
+`parr->size = Size2;` Asignación de memoria de la información ingresada
 
-`for(int i = 0; i < Size2; i++ )`
+`for(int i = 0; i < Size2; i++ )` Ciclo para ingresar los elementos del arreglo dependiendo de la dimensión
 
-`{fgets(cont, 10, stdin);`
+`{fgets(cont, 10, stdin);` Input de los elementos
 
-`*(parr->pdata+i) = strtol(cont, &endptr, 10);`
+`*(parr->pdata+i) = strtol(cont, &endptr, 10);` conversión de char a long y luego se asigna la pos de memoria
 
-`arrOut->pdata = malloc(50);`
+`arrOut->pdata = malloc(50);` Posición de memoria para guardar los elementos de Arr1 en Arr2
 
-`int pos = 0;`
+`int pos = 0;` Dimensión inicial del arreglo
 
 `int a = 0;`
 
