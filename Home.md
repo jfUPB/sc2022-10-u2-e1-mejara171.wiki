@@ -1,5 +1,4 @@
-void getArray(struct array *parr)
-{
+
     parr->pdata = malloc(50);
     char size[10];
     char *endptr;
@@ -9,8 +8,7 @@ void getArray(struct array *parr)
     if(fgets(size, 10, stdin) != NULL){
         Size2
  = strtol(size, &endptr, 10);
-        parr->size = Size2
-;
+        parr->size = Size2;
         for(int i = 0; i < Size2; i++ ){
             fgets(cont, 10, stdin);
             *(parr->pdata+i) = strtol(cont, &endptr, 10);                     
@@ -19,8 +17,7 @@ void getArray(struct array *parr)
    
 }
 
-void arrayCommon(struct array *arrIn1, struct array *arrIn2, struct array *arrOut)
-{
+
     arrOut->pdata = malloc(50);
     int pos = 0;
     int a = 0;
