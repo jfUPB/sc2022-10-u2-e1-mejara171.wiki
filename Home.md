@@ -39,4 +39,4 @@
 
     arrOut->size = pos;
     
-}
+
