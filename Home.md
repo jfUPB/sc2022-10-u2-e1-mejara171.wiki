@@ -13,7 +13,6 @@
         }
     }
    
-}
 
 
     arrOut->pdata = malloc(50);
