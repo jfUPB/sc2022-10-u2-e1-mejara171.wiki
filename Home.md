@@ -8,7 +8,8 @@
 
 `char cont[10];`
 
-`if(fgets(size, 10, stdin) != NULL)
+`if(fgets(size, 10, stdin) != NULL)`
+
 `Size2 = strtol(size, &endptr, 10);`
 
     `parr->size = Size2;`
